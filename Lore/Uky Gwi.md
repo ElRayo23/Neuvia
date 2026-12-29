@@ -6,7 +6,6 @@ title: "Uky Gwi"
 
 > Quelle: [Originalnotiz in Notion](https://app.notion.com/p/18b60f7443dc8033bb94cb3e4cd3604b)
 
-<file source="notion-file-block://19060f74-43dc-8029-829b-c291d1bc0ffb/45ca4e6b-67ae-4b0b-861f-fbd021dfdb84?space_id=a87e6d39-367c-43e5-996a-01615f5bc6fa&name=Jacob.pdf" />
 
 \-	älterer superstarker Bruder [[Velik]]
 
