@@ -107,12 +107,25 @@ import createDOMPurify from "dompurify";
 
   const markdownRenderer = new marked.Renderer();
   const defaultImageRenderer = markdownRenderer.image.bind(markdownRenderer);
+  const defaultLinkRenderer = markdownRenderer.link.bind(markdownRenderer);
   markdownRenderer.image = (token) => {
     const href = String(token.href || "");
     if (!href || /^(https?:|data:|blob:|\/|#)/i.test(href)) return defaultImageRenderer(token);
     const src = apiUrl("/api/public-asset", resolveAssetPath(href));
     const title = token.title ? ' title="' + esc(token.title) + '"' : "";
     return '<img loading="lazy" class="neuvia-live-image" src="' + esc(src) + '" alt="' + esc(token.text || "") + '"' + title + '>';
+  };
+  markdownRenderer.link = (token) => {
+    const href = String(token.href || "");
+    if (/\.pdf(?:[?#].*)?$/i.test(href) && !/^(https?:|data:|blob:|\/|#)/i.test(href)) {
+      const url = apiUrl("/api/public-asset", resolveAssetPath(href));
+      const original = token.href;
+      token.href = url;
+      const html = defaultLinkRenderer(token);
+      token.href = original;
+      return html.replace("<a ", '<a target="_blank" rel="noopener" ');
+    }
+    return defaultLinkRenderer(token);
   };
 
   const wikiExtension = {
