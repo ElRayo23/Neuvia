@@ -1,1 +1,1 @@
-Herrscherfamilie über den [[Akademiedistrikt]] und [[Das Kilianische Imperium]]. Die Familie besteht aus Menschen, gelegentlich Zwerge und Halblinge. 
+Herrscherfamilie über den [[Akademiedistrikt]] und [[Lore/Das Kilianische Imperium]]. Die Familie besteht aus Menschen, gelegentlich Zwerge und Halblinge. 

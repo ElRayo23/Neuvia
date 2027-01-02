@@ -4,14 +4,14 @@ title: Musik
 
 # Musik
 
-- [[Das Kilianische Imperium]]
+- [[Musik/Das Kilianische Imperium]]
 - [[Sumanisches Ordensreich]]
 - [[Westsuman]]
 - [[Ashtina]]
 - [[Miran]]
 - [[Haven]]
 - [[Asmidir]]
-- [[Kali Allagatas Moongrave]]
-- [[Turros]]
+- [[Musik/Kali Allagatas Moongrave]]
+- [[Musik/Turros]]
 - [[DnD Fest]]
 - [[DnD Storytelling]]
