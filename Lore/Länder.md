@@ -1,4 +1,4 @@
-[[Das Kilianische Imperium]]
+[[Lore/Das Kilianische Imperium]]
 [[Rhaskan]]
 [[Königreich Tandreol]]
 [[Das Sumanische Ordensreich]]
