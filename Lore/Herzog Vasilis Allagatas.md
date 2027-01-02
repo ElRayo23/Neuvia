@@ -1,2 +1,2 @@
 Herrscher von [[Herzogtum Ashtina]]
-Vater von [[Kali Allagatas Moongrave]] 
+Vater von [[Lore/Kali Allagatas Moongrave]] 
